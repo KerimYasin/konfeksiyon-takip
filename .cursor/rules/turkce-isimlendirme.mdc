@@ -1,0 +1,10 @@
+---
+description: Proje isimlendirme ve öğretici çalışma kuralları
+alwaysApply: true
+---
+- Sınıf, metot, değişken, paket, tablo ve sütun adları Türkçe olsun, ASCII karakterle yazılsın (ç→c, ğ→g, ı→i, ö→o, ş→s, ü→u).
+- Sınıflar PascalCase (Siparis), metot ve değişkenler camelCase (toplamTutarHesapla), tablo ve sütunlar snake_case (siparis_kalemi).
+- Yalnızca framework’ün beklediği get/set önekleri ve anotasyonlar İngilizce kalabilir.
+- Katmanlar: varlik, depo, servis, arayuz, rapor, yardimci. Arayüz doğrudan depoyu çağırmasın; servis üzerinden gitsin.
+- Her yeni sınıf için kısa bir Türkçe sınıf yorumu yaz ve neden bu şekilde yazıldığını açıkla.
+- Ben öğrenmek için çalışıyorum: kod yazmadan önce ne yapacağını 3-5 cümleyle anlat; istemediğim dosyaya dokunma.
